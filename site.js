@@ -1,0 +1,1 @@
+(function(){var b=document.getElementById('pr');if(!b)return;function f(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%'}addEventListener('scroll',f,{passive:true});f()})();
